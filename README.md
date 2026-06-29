@@ -8,19 +8,19 @@ Built using **HTML5**, **Bootstrap 5.3**, **Vanilla CSS**, **Modern JavaScript (
 
 ## ✨ Features & Highlights
 
-- 📱 **Fully Responsive Bootstrap Grid:** Adapts dynamically to mobiles, tablets, laptops, and ultra-wide screens.
-- 🎨 **Glassmorphism Design:** Beautiful translucent overlays, subtle border accents, and blur-based backdrop panels.
-- 🌓 **Dynamic Theme Toggling:** Toggles dark/light modes on the fly, persists selections via `localStorage`, and adapts canvas configurations.
-- 🌌 **Interactive Canvas Background:** Custom HTML5 canvas particle node network that moves dynamically and links relative nodes on pointer moves.
-- 📁 **Centralized Customization (`public/js/data.js`):** Change all site content (name, biography, email, links, work timeline, skills levels, project names, architecture summaries) in one single file!
-- 🔍 **Filterable Portfolio Cards:** Classify projects dynamically by categories (e.g., Frontend, Full-Stack) with transition effects.
-- ⚙️ **Bootstrap Modal Popups:** Clicking project cards triggers detail modals containing tech stacks, architecture logs, integration lists, repository links, and demos.
-- ✍️ **Server-Driven Blog Section:** Fetches dynamic articles from the Express backend via REST API (`/api/blog`) with custom loaders and local fallbacks.
-- 📬 **Full-Stack Contact Processing:** Form validating checks, animated loaders, error states, and a Node.js POST API endpoint `/api/contact` saving messages in a database (`data/messages.json`) and logging email templates to the console.
+-  **Fully Responsive Bootstrap Grid:** Adapts dynamically to mobiles, tablets, laptops, and ultra-wide screens.
+-  **Glassmorphism Design:** Beautiful translucent overlays, subtle border accents, and blur-based backdrop panels.
+-  **Dynamic Theme Toggling:** Toggles dark/light modes on the fly, persists selections via `localStorage`, and adapts canvas configurations.
+-  **Interactive Canvas Background:** Custom HTML5 canvas particle node network that moves dynamically and links relative nodes on pointer moves.
+-  **Centralized Customization (`public/js/data.js`):** Change all site content (name, biography, email, links, work timeline, skills levels, project names, architecture summaries) in one single file!
+-  **Filterable Portfolio Cards:** Classify projects dynamically by categories (e.g., Frontend, Full-Stack) with transition effects.
+-  **Bootstrap Modal Popups:** Clicking project cards triggers detail modals containing tech stacks, architecture logs, integration lists, repository links, and demos.
+-  **Server-Driven Blog Section:** Fetches dynamic articles from the Express backend via REST API (`/api/blog`) with custom loaders and local fallbacks.
+-  **Full-Stack Contact Processing:** Form validating checks, animated loaders, error states, and a Node.js POST API endpoint `/api/contact` saving messages in a database (`data/messages.json`) and logging email templates to the console.
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - **Frontend:** HTML5, Bootstrap 5.3 (CDN), Vanilla CSS, JavaScript (ES6+), FontAwesome Icons.
 - **Backend:** Node.js, Express.js, CORS.
@@ -28,7 +28,7 @@ Built using **HTML5**, **Bootstrap 5.3**, **Vanilla CSS**, **Modern JavaScript (
 
 ---
 
-## 📂 Project Directory Structure
+##  Project Directory Structure
 
 ```text
 portfolio/
@@ -53,7 +53,7 @@ portfolio/
 
 ---
 
-## 🚀 Setup & Launch Instructions
+##  Setup & Launch Instructions
 
 ### Prerequisites
 Make sure you have [Node.js](https://nodejs.org) (v16.0.0 or higher) installed on your system.
@@ -71,7 +71,7 @@ npm start
 ```
 You should see the output in the console:
 ```text
-🚀 Portfolio server is live and running on http://localhost:3000
+ Portfolio server is live and running on http://localhost:3000
 ```
 
 ### 3. View the Site
@@ -82,7 +82,7 @@ http://localhost:3000
 
 ---
 
-## ✍️ How to Personalize the Website
+##  How to Personalize the Website
 
 To update this portfolio to be your own professional website, edit the properties inside [data.js](file:///c:/portfolio/public/js/data.js):
 
@@ -93,7 +93,7 @@ To update this portfolio to be your own professional website, edit the propertie
 
 ---
 
-## 📩 Contact API Endpoint Validation
+##  Contact API Endpoint Validation
 
 The backend service validates POST requests sent to `/api/contact`:
 - Validates the presence of required variables (`name`, `email`, `message`).
