@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1782744047850",
+    "name": "Test Suite",
+    "email": "test@srm.edu",
+    "subject": "CRM System Project",
+    "message": "Automated test query.",
+    "timestamp": "2026-06-29T14:40:47.850Z"
+  },
+  {
+    "id": "1782744973811",
+    "name": "man",
+    "email": "test@srm.edu",
+    "subject": "CRM System Project",
+    "message": "jwehy23",
+    "timestamp": "2026-06-29T14:56:13.811Z"
+  }
+]
